@@ -1,0 +1,3 @@
+﻿scenario;allocation_scenario;smallest_qualifying_tested_fleet;status;service_target;scope
+low;airport;7;preliminary_only_no_final_fleet_decision;0,95;"tested fleet sizes only; criterion uses day-request cohort mean, not CI bound"
+low;demand;7;preliminary_only_no_final_fleet_decision;0,95;"tested fleet sizes only; criterion uses day-request cohort mean, not CI bound"

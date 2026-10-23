@@ -1,0 +1,528 @@
+{
+  "by_destination": {
+    "VAR": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 95
+    },
+    "OTP": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 85
+    },
+    "SOF": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 75
+    },
+    "TIA": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 75
+    },
+    "ATH": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 95
+    },
+    "IST": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "OHD": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 90
+    },
+    "SKP": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 75
+    },
+    "CAN": {
+      "category": "long",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 650
+    },
+    "AYT": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 140
+    },
+    "MUH": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 160
+    },
+    "SVO": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 190
+    },
+    "GOT": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 170
+    },
+    "ALC": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 185
+    },
+    "FRA": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 125
+    },
+    "FKB": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 120
+    },
+    "JSI": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 100
+    },
+    "AMS": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 150
+    },
+    "PMI": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 160
+    },
+    "MUC": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 95
+    },
+    "FMM": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "ZAG": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 75
+    },
+    "FLR": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 115
+    },
+    "KRK": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "PRG": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 120
+    },
+    "HAJ": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 130
+    },
+    "GVA": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 125
+    },
+    "DUS": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 140
+    },
+    "BCN": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 160
+    },
+    "TGD": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 55
+    },
+    "HRG": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 190
+    },
+    "CDG": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 160
+    },
+    "SZG": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 120
+    },
+    "BRU": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 145
+    },
+    "MXP": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 105
+    },
+    "TIV": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 55
+    },
+    "ZRH": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 115
+    },
+    "STR": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "FCO": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 95
+    },
+    "NUE": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 115
+    },
+    "VIE": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 80
+    },
+    "AHO": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 125
+    },
+    "LJU": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 85
+    },
+    "CGN": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 130
+    },
+    "BNX": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 55
+    },
+    "AER": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 170
+    },
+    "LCA": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 150
+    },
+    "LHR": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 180
+    },
+    "BSL": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 125
+    },
+    "LTN": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 180
+    },
+    "MLA": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 115
+    },
+    "CTA": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "HER": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 115
+    },
+    "JMK": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "DTM": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 140
+    },
+    "NAP": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 95
+    },
+    "LIS": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 230
+    },
+    "BVA": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 160
+    },
+    "PUY": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 85
+    },
+    "DOH": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 300
+    },
+    "CFU": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 90
+    },
+    "SKG": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 75
+    },
+    "BUD": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 75
+    },
+    "JFK": {
+      "category": "long",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 600
+    },
+    "SPU": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 75
+    },
+    "OMO": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 60
+    },
+    "SJJ": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 55
+    },
+    "DBV": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 65
+    },
+    "DXB": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 330
+    },
+    "RIX": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 140
+    },
+    "WAW": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 105
+    },
+    "MAD": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 200
+    },
+    "SAW": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "NCE": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 125
+    },
+    "BER": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 115
+    },
+    "ARN": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 160
+    },
+    "CPH": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 140
+    },
+    "OSL": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 175
+    },
+    "HAM": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 140
+    },
+    "BLQ": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "VCE": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 110
+    },
+    "BRI": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 90
+    },
+    "MMX": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 135
+    },
+    "LED": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 190
+    },
+    "ESB": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 130
+    },
+    "GOJ": {
+      "category": "medium",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 205
+    },
+    "MIR": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 140
+    },
+    "BGY": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 105
+    },
+    "CHQ": {
+      "category": "short",
+      "basis": "inherited_previous_model_block_time",
+      "reference_block_time_min": 120
+    },
+    "TLV": {
+      "category": "medium",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "OPO": {
+      "category": "medium",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "BBU": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "BJV": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "LUX": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "ZAD": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "CMF": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "CEQ": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "QSR": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "OLB": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "MGL": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "QOZ": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "INI": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "VNO": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "NYO": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "EIN": {
+      "category": "short",
+      "basis": "explicit_working_route_category_assumption_not_FR24_duration"
+    },
+    "TBS": {
+      "category": "short",
+      "basis": "inherited_previous_model_reverse_route_block_time",
+      "reference_block_time_min": 120
+    },
+    "KZN": {
+      "category": "short",
+      "basis": "inherited_previous_model_reverse_route_block_time",
+      "reference_block_time_min": 120
+    }
+  },
+  "unknown_general_aviation": {
+    "category": "short",
+    "basis": "working_assumption_for_unknown_destination_GA_only"
+  },
+  "note_sr": "Категорије су наследне или експлицитне моделске претпоставке. Трајање лета није измерено из FR24; граничне руте проверити."
+}

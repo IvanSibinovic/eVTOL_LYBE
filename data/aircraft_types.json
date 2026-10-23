@@ -1,0 +1,831 @@
+{
+  "schema_version": "1.0",
+  "created_on": "2026-10-18",
+  "simulation_airport": "LYBE",
+  "purpose_sr": "Каталог репрезентативних путничких капацитета за FR24 улазне летове и запис усвојених моделских правила.",
+  "capacity_policy": {
+    "unit": "passenger_seats_excluding_crew",
+    "selection": "one_representative_configuration_per_type_with_VIP_and_cargo_distinguished",
+    "most_common_configuration_statistically_verified": false,
+    "note_sr": "Изабрани капацитети су објављене конфигурације или образложене претпоставке. Не представљају потврђене капацитете свих регистрација и оператора на датум лета. Код малих ваздухоплова одузето је једно пилотско место."
+  },
+  "aircraft_types": {
+    "A20N": {
+      "icao_type_designator": "A20N",
+      "name": "Airbus A320neo",
+      "passenger_capacity": 180,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Конфигурација Lufthansa као репрезентативна за тип; важи и за претпостављени тип VF507.",
+      "source_ids": [
+        "LH"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "A21N": {
+      "icao_type_designator": "A21N",
+      "name": "Airbus A321neo",
+      "passenger_capacity": 239,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Конфигурација Wizz Air као доминантног оператора овог типа у улазним записима; остали оператори апроксимирани.",
+      "source_ids": [
+        "W6"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "A319": {
+      "icao_type_designator": "A319",
+      "name": "Airbus A319-100",
+      "passenger_capacity": 144,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна конфигурација Air Serbia.",
+      "source_ids": [
+        "JU"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "A320": {
+      "icao_type_designator": "A320",
+      "name": "Airbus A320-200",
+      "passenger_capacity": 180,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "180 места; не тврди се да сви оператори у бази имају исту конфигурацију.",
+      "source_ids": [
+        "JU"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "A321": {
+      "icao_type_designator": "A321",
+      "name": "Airbus A321-200",
+      "passenger_capacity": 180,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Изабран репрезентативан двокласни капацитет у распону произвођача; није статистички утврђена најчешћа конфигурација.",
+      "source_ids": [
+        "A321"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "A332": {
+      "icao_type_designator": "A332",
+      "name": "Airbus A330-200",
+      "passenger_capacity": 268,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Једна објављена конфигурација Air Serbia; није просек свих њихових A330.",
+      "source_ids": [
+        "JU"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "AT72_cargo": {
+      "icao_type_designator": "AT72",
+      "name": "ATR 72 freighter",
+      "passenger_capacity": 0,
+      "capacity_excludes_crew": true,
+      "category": "cargo",
+      "capacity_status": "zero_demand_by_accepted_cargo_classification",
+      "configuration_note_sr": "Нула путничких места за моделску теретну конфигурацију у овом скупу, не за све авионе исте ICAO ознаке. Постојећи include_in_passenger_demand=false има предност.",
+      "source_ids": [],
+      "decision_basis": "user-approved cargo exclusions in reviewed input files",
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "excluded_cargo"
+    },
+    "AT76": {
+      "icao_type_designator": "AT76",
+      "name": "ATR 72-600",
+      "passenger_capacity": 72,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Конфигурација Air Serbia.",
+      "source_ids": [
+        "JU"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "B38M": {
+      "icao_type_designator": "B38M",
+      "name": "Boeing 737 MAX 8",
+      "passenger_capacity": 166,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "10 business + 156 economy; flydubai доминира у записима, исти капацитет по типу примењен и на Norwegian.",
+      "source_ids": [
+        "FZ"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "B734_cargo": {
+      "icao_type_designator": "B734",
+      "name": "Boeing 737-400 freighter",
+      "passenger_capacity": 0,
+      "capacity_excludes_crew": true,
+      "category": "cargo",
+      "capacity_status": "zero_demand_by_accepted_cargo_classification",
+      "configuration_note_sr": "Нула путничких места за моделску теретну конфигурацију у овом скупу, не за све авионе исте ICAO ознаке. Постојећи include_in_passenger_demand=false има предност.",
+      "source_ids": [],
+      "decision_basis": "user-approved cargo exclusions in reviewed input files",
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "excluded_cargo"
+    },
+    "B738": {
+      "icao_type_designator": "B738",
+      "name": "Boeing 737-800",
+      "passenger_capacity": 189,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна једнокласна конфигурација.",
+      "source_ids": [
+        "B738"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "B763_cargo": {
+      "icao_type_designator": "B763",
+      "name": "Boeing 767-300 freighter",
+      "passenger_capacity": 0,
+      "capacity_excludes_crew": true,
+      "category": "cargo",
+      "capacity_status": "zero_demand_by_accepted_cargo_classification",
+      "configuration_note_sr": "Нула путничких места за моделску теретну конфигурацију у овом скупу, не за све авионе исте ICAO ознаке. Постојећи include_in_passenger_demand=false има предност.",
+      "source_ids": [],
+      "decision_basis": "user-approved cargo exclusions in reviewed input files",
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "excluded_cargo"
+    },
+    "BCS3": {
+      "icao_type_designator": "BCS3",
+      "name": "Airbus A220-300",
+      "passenger_capacity": 148,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Конфигурација airBaltic.",
+      "source_ids": [
+        "BT"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "C172": {
+      "icao_type_designator": "C172",
+      "name": "Cessna 172 Skyhawk",
+      "passenger_capacity": 3,
+      "capacity_excludes_crew": true,
+      "category": "general_aviation",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "4 укупна места минус 1 пилот; путник на копилотском месту је моделска претпоставка.",
+      "source_ids": [
+        "C172"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "C25M": {
+      "icao_type_designator": "C25M",
+      "name": "Cessna Citation M2",
+      "passenger_capacity": 5,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Пет путничких места уз два пилота; без приписивања регистрације из извора нашем лету.",
+      "source_ids": [
+        "M2"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "C501": {
+      "icao_type_designator": "C501",
+      "name": "Cessna Citation I/SP",
+      "passenger_capacity": 5,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна чартер конфигурација; не потврђује конкретан авион у записима.",
+      "source_ids": [
+        "C501"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "C525": {
+      "icao_type_designator": "C525",
+      "name": "Cessna CitationJet / CJ1",
+      "passenger_capacity": 6,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Bartolini наводи 6 путничких места + 2 пилота; користи се као репрезентативна конфигурација типа.",
+      "source_ids": [
+        "CJ1"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "C55B": {
+      "icao_type_designator": "C55B",
+      "name": "Cessna Citation Bravo",
+      "passenger_capacity": 7,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна конфигурација са седам путничких места.",
+      "source_ids": [
+        "BRAVO"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "C56X": {
+      "icao_type_designator": "C56X",
+      "name": "Cessna Citation Excel / XLS",
+      "passenger_capacity": 9,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Aeropartner наводи 9 путничких места; капацитет других конфигурација варира.",
+      "source_ids": [
+        "XLS"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "C68A": {
+      "icao_type_designator": "C68A",
+      "name": "Cessna Citation Latitude",
+      "passenger_capacity": 7,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Конфигурација NetJets.",
+      "source_ids": [
+        "LAT"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "CRJ2_VIP": {
+      "icao_type_designator": "CRJ2",
+      "name": "Bombardier Challenger 850 / CRJ200 VIP",
+      "passenger_capacity": 12,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна VIP конфигурација за AXY290E; конкретна регистрација и конфигурација нису потврђене.",
+      "source_ids": [
+        "AX"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "DA40": {
+      "icao_type_designator": "DA40",
+      "name": "Diamond DA40",
+      "passenger_capacity": 3,
+      "capacity_excludes_crew": true,
+      "category": "general_aviation",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "4 укупна места минус 1 пилот.",
+      "source_ids": [
+        "DA40"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "E120_cargo": {
+      "icao_type_designator": "E120",
+      "name": "Embraer EMB-120 freighter",
+      "passenger_capacity": 0,
+      "capacity_excludes_crew": true,
+      "category": "cargo",
+      "capacity_status": "zero_demand_by_accepted_cargo_classification",
+      "configuration_note_sr": "Нула путничких места за моделску теретну конфигурацију у овом скупу, не за све авионе исте ICAO ознаке. Постојећи include_in_passenger_demand=false има предност.",
+      "source_ids": [],
+      "decision_basis": "user-approved cargo exclusions in reviewed input files",
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "excluded_cargo"
+    },
+    "E145": {
+      "icao_type_designator": "E145",
+      "name": "Embraer ERJ-145",
+      "passenger_capacity": 49,
+      "capacity_excludes_crew": true,
+      "category": "group_charter",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "49 места; по договору исти модел попуњености као за пословну и општу авијацију.",
+      "source_ids": [
+        "PE"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "E190": {
+      "icao_type_designator": "E190",
+      "name": "Embraer 190",
+      "passenger_capacity": 108,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "8 business + 100 economy; Bulgaria Air.",
+      "source_ids": [
+        "FB"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "E195": {
+      "icao_type_designator": "E195",
+      "name": "Embraer 195",
+      "passenger_capacity": 118,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Конфигурација Air Serbia као репрезентативна и за остале операторе.",
+      "source_ids": [
+        "JU"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "E295": {
+      "icao_type_designator": "E295",
+      "name": "Embraer 195-E2",
+      "passenger_capacity": 136,
+      "capacity_excludes_crew": true,
+      "category": "airline",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Усвојено према KLM најави реконфигурације до јуна 2026; потврда по регистрацији није доступна.",
+      "source_ids": [
+        "KL"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": null
+    },
+    "E35L": {
+      "icao_type_designator": "E35L",
+      "name": "Embraer Legacy 600/650",
+      "passenger_capacity": 13,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна Legacy 600 конфигурација примењена на породицу E35L.",
+      "source_ids": [
+        "LEGACY"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "E55P": {
+      "icao_type_designator": "E55P",
+      "name": "Embraer Phenom 300",
+      "passenger_capacity": 8,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Конфигурација Pan Europeenne.",
+      "source_ids": [
+        "PE300"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "F2TH": {
+      "icao_type_designator": "F2TH",
+      "name": "Dassault Falcon 2000 family",
+      "passenger_capacity": 10,
+      "capacity_excludes_crew": true,
+      "category": "business",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна конфигурација Falcon 2000.",
+      "source_ids": [
+        "FALCON"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "GAZL": {
+      "icao_type_designator": "GAZL",
+      "name": "Aerospatiale / SOKO Gazelle",
+      "passenger_capacity": 4,
+      "capacity_excludes_crew": true,
+      "category": "helicopter",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "Репрезентативна транспортна конфигурација 1 пилот + 4 путника; не потврђује намену конкретне операције.",
+      "source_ids": [
+        "GAZL"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "R66": {
+      "icao_type_designator": "R66",
+      "name": "Robinson R66",
+      "passenger_capacity": 4,
+      "capacity_excludes_crew": true,
+      "category": "helicopter",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "5 укупних места минус 1 пилот; општа путничка, не полицијска конфигурација.",
+      "source_ids": [
+        "R66"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "S450": {
+      "icao_type_designator": "S450",
+      "name": "Aero-East-Europe SILA 450C",
+      "passenger_capacity": 1,
+      "capacity_excludes_crew": true,
+      "category": "general_aviation",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "2 укупна места минус 1 пилот; S450 је SILA 450, не Soko авион.",
+      "source_ids": [
+        "S450"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "TBM9": {
+      "icao_type_designator": "TBM9",
+      "name": "Daher TBM 900 family",
+      "passenger_capacity": 5,
+      "capacity_excludes_crew": true,
+      "category": "general_aviation",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "6 укупних места минус 1 пилот; ако се користе два пилота преостају 4, али то овде није усвојено.",
+      "source_ids": [
+        "TBM"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    },
+    "TWEN": {
+      "icao_type_designator": "TWEN",
+      "name": "Tecnam P2010 Twenty-Ten",
+      "passenger_capacity": 3,
+      "capacity_excludes_crew": true,
+      "category": "general_aviation",
+      "capacity_status": "representative_configuration_assumption",
+      "configuration_note_sr": "4 укупна места минус 1 пилот; TWEN је конкретан тип, не ознака непознатог двомоторца.",
+      "source_ids": [
+        "TWEN"
+      ],
+      "actual_flight_configuration_verified": false,
+      "demand_parameter_profile": "business_and_general_aviation"
+    }
+  },
+  "input_linking": {
+    "type_field": "model_aircraft_type_code",
+    "defaults_scope": "only_the_two_reviewed_LYBE_input_files_and_their_boundary_records",
+    "lookup_order": [
+      "apply include_in_passenger_demand filter",
+      "record_configuration_overrides if present",
+      "dataset_default_configuration_by_icao"
+    ],
+    "dataset_default_configuration_by_icao": {
+      "A20N": "A20N",
+      "A21N": "A21N",
+      "A319": "A319",
+      "A320": "A320",
+      "A321": "A321",
+      "A332": "A332",
+      "AT72": "AT72_cargo",
+      "AT76": "AT76",
+      "B38M": "B38M",
+      "B734": "B734_cargo",
+      "B738": "B738",
+      "B763": "B763_cargo",
+      "BCS3": "BCS3",
+      "C172": "C172",
+      "C25M": "C25M",
+      "C501": "C501",
+      "C525": "C525",
+      "C55B": "C55B",
+      "C56X": "C56X",
+      "C68A": "C68A",
+      "CRJ2": "CRJ2_VIP",
+      "DA40": "DA40",
+      "E120": "E120_cargo",
+      "E145": "E145",
+      "E190": "E190",
+      "E195": "E195",
+      "E295": "E295",
+      "E35L": "E35L",
+      "E55P": "E55P",
+      "F2TH": "F2TH",
+      "GAZL": "GAZL",
+      "R66": "R66",
+      "S450": "S450",
+      "TBM9": "TBM9",
+      "TWEN": "TWEN"
+    },
+    "record_configuration_overrides": {
+      "BEG-T-0141": "E120_cargo",
+      "BEG-T-0178": "B763_cargo",
+      "BEG-T-0182": "B734_cargo",
+      "BEG-T-0184": "AT72_cargo",
+      "BEG-T-0001": "B734_cargo",
+      "BEG-T-0004": "AT72_cargo",
+      "BEG-L-0058": "AT72_cargo",
+      "BEG-L-0069": "E120_cargo",
+      "BEG-L-0072": "B734_cargo",
+      "BEG-L-0158": "B763_cargo",
+      "BEG-L-0186": "CRJ2_VIP"
+    },
+    "note_sr": "Постојећи JSON фајлови летова нису измењени. Када се каталог увеже у код, користити овај mapping. За нове летове AT72/B734/B763/E120/CRJ2 конфигурацију поново проверити; ово нису универзалне подразумеване вредности."
+  },
+  "agreed_model_rules": {
+    "implementation_status": "implemented_in_updated_model_config_is_authoritative",
+    "taxi": {
+      "profiles": {
+        "in": {
+          "distribution": "gamma",
+          "parameterization": "shape_scale",
+          "mean_minutes": 5.3,
+          "standard_deviation_minutes": 2.3,
+          "shape": 5.310018903591683,
+          "scale_minutes": 0.9981132075471697,
+          "source_id": "TXI"
+        },
+        "out": {
+          "distribution": "gamma",
+          "parameterization": "shape_scale",
+          "mean_minutes": 11.5,
+          "standard_deviation_minutes": 4.2,
+          "shape": 7.497165532879819,
+          "scale_minutes": 1.5339130434782609,
+          "source_id": "TXO"
+        }
+      },
+      "shape_formula": "(mean / standard_deviation)^2",
+      "scale_formula": "standard_deviation^2 / mean",
+      "arrival_conversion": "estimated_in_block = FR24_landing + taxi_in",
+      "departure_conversion": "estimated_off_block = FR24_takeoff - taxi_out",
+      "sampling_unit": "one_draw_per_airline_or_other_aircraft_flight_per_replication_not_per_passenger",
+      "common_random_numbers": "same taxi draw for same flight and replication across all eVTOL fleet-size and allocation scenarios",
+      "raw_FR24_times_preserved": true,
+      "hard_truncation": null,
+      "source_population": "commercial passenger flights, LYBE, IATA summer 2025",
+      "extension_to_business_GA_helicopters": "model assumption by analogy",
+      "gamma_fit_is_empirically_validated": false,
+      "fit_note_sr": "Метод момената: репродукује средњу вредност и SD. За taxi-out моделски P10≈6,55 и P90≈17,10, док извор наводи 8 и 15. Проверити границе обухвата летова након корекције; гама расподела нема коначан максимум."
+    },
+    "business_and_general_aviation": {
+      "categories": [
+        "business",
+        "general_aviation",
+        "helicopter",
+        "group_charter"
+      ],
+      "empty_flight_probability": 0.41,
+      "nonempty_load_factor": 0.635,
+      "load_factor_derivation": "4.7 / 7.4 = 0.635135..., adopted rounded value 0.635",
+      "source_id": "TE",
+      "integer_passenger_rule": "stochastic_round(capacity * 0.635) after separate empty-flight Bernoulli draw",
+      "stochastic_round_definition": "floor(x) + Bernoulli(x - floor(x))",
+      "single_passenger_capacity_edge_case": {
+        "type_key": "S450",
+        "status": "resolved_same_rule_as_business",
+        "note_sr": "Без посебног минимума један; P(1 путник)=0,59 × 0,635 = 0,37465."
+      },
+      "eVTOL_adoption_is_separate": true,
+      "extension_to_GA_and_helicopters": "user-accepted analogy, not locally validated"
+    },
+    "airline_load_factor_calibration": {
+      "status": "computed_from_calibration_day",
+      "reference_load_factor": 0.8618569821200511,
+      "target_passenger_movements": 40584,
+      "airline_seats": 46320,
+      "business_seats": 331,
+      "expected_business_passengers": 124.00915,
+      "formula": "(40584 - 331 * 0.59 * 0.635 - 7170 * 0.937) / 39150",
+      "EUP421_profile": "business_and_general_aviation"
+    }
+  },
+  "sources": {
+    "JU": {
+      "title": "Air Serbia — Our fleet",
+      "url": "https://www.airserbia.com/en/about-us/our-story",
+      "accessed_on": "2026-10-18",
+      "note_sr": "Објављене конфигурације су основа репрезентативних капацитета, не потврда конкретне регистрације на дан лета."
+    },
+    "LH": {
+      "title": "Lufthansa — A320neo, 180 seats",
+      "url": "https://www.lufthansa.com/lb/en/32n",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "W6": {
+      "title": "Wizz Air — half-year report F24",
+      "url": "https://wizzair.com/static/docs/default-source/downloadable-documents/corporate-website-transfer-documents/results-and-presentations/wizz-air-holding-plc-half-year-report-f2420230930-stock-market-report.pdf",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "A321": {
+      "title": "Airbus — A321ceo",
+      "url": "https://aircraft.airbus.com/en/aircraft/a320-family/a321ceo",
+      "accessed_on": "2026-10-18",
+      "note_sr": "Произвођач наводи распон типичних капацитета; избор 180 је моделска претпоставка у том распону."
+    },
+    "B738": {
+      "title": "Norwegian — Our aircraft",
+      "url": "https://www.norwegian.com/uk/about/our-story/our-aircraft/",
+      "accessed_on": "2026-10-18",
+      "note_sr": "Пример стварне конфигурације 189 места; оператор се не приписује летовима у бази."
+    },
+    "FZ": {
+      "title": "flydubai — MAX 8 configuration",
+      "url": "https://news.flydubai.com/flydubai-participates-at-the-dubai-airshow-with-one-of-its-boeing-737-max-8-aircraft",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "BT": {
+      "title": "airBaltic — Fleet",
+      "url": "https://company.airbaltic.com/en/fleet",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "FB": {
+      "title": "Bulgaria Air — ACMI partnership with Air Serbia",
+      "url": "https://air.bg/en/posts/bulgaria-air-continues-its-acmi-partnership-with-air-serbia",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "KL": {
+      "title": "KLM — E195-E2 cabin renewal",
+      "url": "https://nieuws.klm.com/klc-vernieuwt-alle-embraer-195-e2s/",
+      "accessed_on": "2026-10-18",
+      "note_sr": "Најављено повећање са 132 на 136 места до јуна 2026. За јул 2026 усвојено 136; завршетак на конкретном авиону није проверен."
+    },
+    "PE": {
+      "title": "Pan Europeenne — Fleet",
+      "url": "https://www.paneuropeenne.com/en/la-flotte/",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "PE300": {
+      "title": "Pan Europeenne — Phenom 300",
+      "url": "https://www.paneuropeenne.com/en/la-flotte/phenom300/",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "AX": {
+      "title": "AirX — Challenger 850, 9H-CLG",
+      "url": "https://www.airx.aero/jets/9h-clg/",
+      "accessed_on": "2026-10-18",
+      "note_sr": "12 места служи само као репрезентативна VIP конфигурација; није утврђено да је AXY290E извршио 9H-CLG."
+    },
+    "M2": {
+      "title": "Albinati — Citation M2 Gen2",
+      "url": "https://www.albinati.aero/en/citation-m2-gen2-1161",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "CJ1": {
+      "title": "Bartolini Air — Charter",
+      "url": "https://bartoliniair.com/charter/",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "XLS": {
+      "title": "Aeropartner — Fleet",
+      "url": "https://www.aeropartner.com/fleet",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "LAT": {
+      "title": "NetJets — Midsize private jets",
+      "url": "https://www.netjets.com/en-us/midsize-private-jets",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "BRAVO": {
+      "title": "Presidential Aviation — Citation Bravo",
+      "url": "https://www.presidential-aviation.com/private-jet-fleets/citation-bravo/",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "C501": {
+      "title": "Amalfi Jets — N501SW Citation I/SP",
+      "url": "https://amalfijets.com/aircraft/light-jets/citation-isp/n501sw",
+      "accessed_on": "2026-10-18",
+      "note_sr": "Објављена понуда чартер посредника; репрезентативан пример 5 места, не доказ најчешће конфигурације."
+    },
+    "FALCON": {
+      "title": "Dassault Falcon Service — Falcon 2000, 10 pax",
+      "url": "https://www.dassaultfalconservice.com/en/charter-services/fleet/falcon-2000-10-pax",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "LEGACY": {
+      "title": "AirX — Legacy 600, 9H-IMP",
+      "url": "https://www.airx.aero/jets/9h-imp/",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "C172": {
+      "title": "Cessna — Skyhawk",
+      "url": "https://customer.cessna.com/sitecore/content/cessnaweb/home/piston/cessna-skyhawk?sc_lang=en",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "DA40": {
+      "title": "Diamond — DA40 technical specifications",
+      "url": "https://www.diamondaircraft.com/en/flight-school-solution/aircraft/da40/tech-specs/",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "TWEN": {
+      "title": "Tecnam — P2010 Tdi FAA certification",
+      "url": "https://tecnam.com/tecnam-p2010-tdi-achieves-faa-certification/",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "S450": {
+      "title": "Aero-East-Europe — SILA 450C",
+      "url": "https://www.aeroeast.net/sila-450c.html",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "TBM": {
+      "title": "Daher — TBM 930 / TBM 900 family",
+      "url": "https://www.tbm.aero/news/card/a-european-corporate-operator-takes-delivery-of-a-new-daher-tbm-930-as-its-fourth-tbm-family-aircraft/109",
+      "accessed_on": "2026-10-18",
+      "note_sr": "Шест укупних седишта; за модел одузето једно пилотско место."
+    },
+    "R66": {
+      "title": "Robinson — FAQ",
+      "url": "https://www.robinsonheli.com/faq",
+      "accessed_on": "2026-10-18",
+      "note_sr": ""
+    },
+    "GAZL": {
+      "title": "Airbus Helicopters — Customer Support Directory 2022",
+      "url": "https://us.airbus.com/sites/g/files/jlcbta141/files/2022-11/CSD_2022_Web.pdf",
+      "accessed_on": "2026-10-18",
+      "note_sr": "SA341G Gazelle: распоред 1+4; примена на непознату варијанту GAZL је претпоставка."
+    },
+    "TE": {
+      "title": "Transport & Environment (2021) — Private jets",
+      "url": "https://www.transportenvironment.org/uploads/files/202209_private_jets_FINAL_with_addendum_2024-05-07-140647_xczq.pdf",
+      "accessed_on": "2026-10-18",
+      "note_sr": "Одељак 8.1: 4,7/7,4 за непразне летове. Усвојени заокружени LF је 0,635; празни летови 0,41 засебно."
+    },
+    "TXI": {
+      "title": "EUROCONTROL — Taxi-in summer 2025",
+      "url": "https://www.eurocontrol.int/sites/default/files/2026-01/eurocontrol-taxi-in-times-summer-2025.xlsx",
+      "accessed_on": "2026-10-18",
+      "note_sr": "LYBE: за прорачун усвојене приказане заокружене вредности 5,3 и 2,3 минута."
+    },
+    "TXO": {
+      "title": "EUROCONTROL — Taxi-out summer 2025",
+      "url": "https://www.eurocontrol.int/sites/default/files/2026-01/eurocontrol-taxi-out-times-summer-2025.xlsx",
+      "accessed_on": "2026-10-18",
+      "note_sr": "LYBE: за прорачун усвојене приказане заокружене вредности 11,5 и 4,2 минута."
+    }
+  },
+  "validation": {
+    "unique_input_type_codes": 35,
+    "configuration_entries": 35,
+    "input_records_including_boundary": 426,
+    "all_input_types_resolved": true,
+    "all_included_records_have_positive_capacity": true,
+    "input_sha256": {
+      "LYBE_FR24_takeoffs_reviewed.json": "04fba2ce58e67ec2fb080551e6572dad2bbe84453bf4ca7065376dab413b6117",
+      "LYBE_FR24_landings_reviewed.json": "1ad13f4ade9bc3e073ce48f9d6a91f63429a0743f24eb725e3ed041bb5ce07a6"
+    }
+  },
+  "agreed_model_update": {
+    "business_empty_probability": 0.41,
+    "business_nonempty_load_factor": 0.635,
+    "S450_rule": "same_rule_as_business; P(one passenger)=0.37465",
+    "airline_load_factor_reference": 0.8618569821200511,
+    "calibration_target": 40584,
+    "wizz_load_factor": 0.937,
+    "transfer_share": 0.2,
+    "reference_date": "2026-07-31"
+  }
+}

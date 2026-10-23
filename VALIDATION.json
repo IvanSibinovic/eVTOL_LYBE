@@ -1,0 +1,47 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "unit_tests_passed": 9,
+  "full_40_replication_experiment_executed": false,
+  "smoke_replications": [
+    {
+      "fleet_size": 4,
+      "allocation_scenario": "airport",
+      "status": "completed",
+      "generated_passengers": 333,
+      "all_period_generated_passengers": 373,
+      "fraction_boarding_within_wait_limit": 0.6276276276276276,
+      "all_period_energy_balance_residual_kwh": 3.069544618483633e-12
+    },
+    {
+      "fleet_size": 4,
+      "allocation_scenario": "demand",
+      "status": "completed",
+      "generated_passengers": 333,
+      "all_period_generated_passengers": 373,
+      "fraction_boarding_within_wait_limit": 0.6096096096096096,
+      "all_period_energy_balance_residual_kwh": -2.4215296434704214e-11
+    },
+    {
+      "fleet_size": 5,
+      "allocation_scenario": "airport",
+      "status": "completed",
+      "generated_passengers": 333,
+      "all_period_generated_passengers": 373,
+      "fraction_boarding_within_wait_limit": 0.8138138138138138,
+      "all_period_energy_balance_residual_kwh": -4.5645265345228836e-11
+    },
+    {
+      "fleet_size": 5,
+      "allocation_scenario": "demand",
+      "status": "completed",
+      "generated_passengers": 333,
+      "all_period_generated_passengers": 373,
+      "fraction_boarding_within_wait_limit": 0.7867867867867868,
+      "all_period_energy_balance_residual_kwh": -1.858779796748422e-11
+    }
+  ],
+  "common_demand_verified": true,
+  "limits": "One smoke replication per preliminary configuration; no statistical fleet conclusion."
+}
